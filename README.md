@@ -9,6 +9,8 @@
 </p>
 
 <p align="center">
+
+
   <a href="https://yourinsights.vercel.app">Live Demo</a> •
   <a href="#features">Features</a> •
   <a href="#usage">Usage</a> •
@@ -25,7 +27,7 @@
 - 📈 **Contribution Graph** - Visual representation of your activity with monthly breakdowns
 - 🗣️ **Top Languages** - Most used programming languages with visual percentages
 - 🙈 **Language Filtering** - Hide specific languages from your stats so percentages only reflect what matters to you
-- 🎨 **Multiple Themes** - 12 beautiful card themes to choose from (GitHub Dark, GitHub Light, Monochrome, Monochrome Light, Radical, Tokyo Night, Dracula, Synthwave, Ocean, Neo Green and more)
+- 🎨 **Multiple Themes** - 13 beautiful card themes to choose from (GitHub Dark, GitHub Light, Monochrome, Monochrome Light, Radical, Tokyo Night, Dracula, Synthwave, Ocean, Neo Green and more)
 - 🌗 **Site Theme Toggle** - Switch the web UI between Light, Dark, and System mode with persistent preference
 - 📥 **Download Options** - Export your stats card as SVG, PNG, or JPG directly from the UI
 - ⚡ **Fast & Optimized** - Edge runtime with intelligent caching for quick loads
