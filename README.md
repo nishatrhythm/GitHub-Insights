@@ -9,8 +9,6 @@
 </p>
 
 <p align="center">
-
-
   <a href="https://yourinsights.vercel.app">Live Demo</a> •
   <a href="#features">Features</a> •
   <a href="#usage">Usage</a> •
