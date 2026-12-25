@@ -25,7 +25,7 @@
 - 📈 **Contribution Graph** - Visual representation of your activity with monthly breakdowns
 - 🗣️ **Top Languages** - Most used programming languages with visual percentages
 - 🙈 **Language Filtering** - Hide specific languages from your stats so percentages only reflect what matters to you
-- 🎨 **Multiple Themes** - 12 beautiful card themes to choose from (GitHub Dark, GitHub Light, Monochrome, Monochrome Light, Radical, Tokyo Night, Dracula, Synthwave, Ocean, Neo Green and more)
+- 🎨 **Multiple Themes** - 13 beautiful card themes to choose from (GitHub Dark, GitHub Light, Monochrome, Monochrome Light, Radical, Tokyo Night, Dracula, Synthwave, Ocean, Neo Green and more)
 - 🌗 **Site Theme Toggle** - Switch the web UI between Light, Dark, and System mode with persistent preference
 - 📥 **Download Options** - Export your stats card as SVG, PNG, or JPG directly from the UI
 - ⚡ **Fast & Optimized** - Edge runtime with intelligent caching for quick loads
@@ -94,6 +94,8 @@ You can exclude certain languages so they don't appear in the languages section 
 | `synthwave` | ![Synthwave](https://yourinsights.vercel.app/api/insight?username=mojombo&theme=synthwave&graph=false&languages=false&streak=false&stats=false&header=false&summary=false&profile=true) |
 | `ocean` | ![Ocean](https://yourinsights.vercel.app/api/insight?username=mojombo&theme=ocean&graph=false&languages=false&streak=false&stats=false&header=false&summary=false&profile=true) |
 | `neo_green` | ![Neo Green](https://yourinsights.vercel.app/api/insight?username=mojombo&theme=neo_green&graph=false&languages=false&streak=false&stats=false&header=false&summary=false&profile=true) |
+| `ocean_radical` | ![Ocean Radical](https://yourinsights.vercel.app/api/insight?username=mojombo&theme=ocean_radical&graph=false) |
+| `solarized_dark` | ![Solarized Dark](https://yourinsights.vercel.app/api/insight?username=mojombo&theme=solarized_dark&graph=false) |
 
 ## Self-Hosting
 
